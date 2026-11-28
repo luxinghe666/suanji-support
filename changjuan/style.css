@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light dark;
+  --paper: #faf8f2;
+  --ink: #1e3029;
+  --subtle: #4e5c55;
+  --green: #17614e;
+  --line: #cdd4c9;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #141c18; --ink: #edf1e8; --subtle: #b1c0b6; --green: #81d2b7; --line: #3e5045; }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 50rem; padding: 0 clamp(1.25rem, 5vw, 3rem); }
+header { border-bottom: 1px solid var(--line); }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; padding: 1.15rem 0; }
+nav a, footer a { padding: .3rem 0; }
+a { color: var(--green); text-underline-offset: .23em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+.brand { font-size: 1.15rem; color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: .04em; }
+main { padding: clamp(2rem, 6vw, 4rem) 0 2rem; }
+h1, h2 { line-height: 1.35; margin: 0; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.15rem); }
+h2 { font-size: clamp(1.22rem, 3vw, 1.45rem); }
+p, ol { margin: .7rem 0; }
+.intro { font-size: 1.15rem; max-width: 37em; margin-top: 1rem; }
+.date { color: var(--subtle); font-size: .93rem; }
+section { margin-top: 2.35rem; }
+ol { padding-left: 1.55rem; }
+li { padding-left: .15rem; margin: .4rem 0; }
+details { border-top: 1px solid var(--line); margin-top: 2.4rem; padding-top: 1rem; }
+summary { color: var(--green); cursor: pointer; font-weight: 600; padding: .4rem 0; }
+footer { border-top: 1px solid var(--line); padding: 1rem 0 2.3rem; font-size: .95rem; }
